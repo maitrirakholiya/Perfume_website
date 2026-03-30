@@ -1,0 +1,11 @@
+node_modules/
+client/node_modules/
+
+*.log
+devserver.err.log
+devserver.out.log
+error.log
+
+.env
+.env.*
+!.env.example
